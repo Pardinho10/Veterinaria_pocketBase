@@ -1,0 +1,14 @@
+# Django Core
+django>=5.0,<6.0
+
+# API Framework
+djangorestframework>=3.14.0
+
+# Authentication
+djangorestframework-simplejwt>=5.0.0
+
+# Middleware and Security
+django-cors-headers>=4.0.0
+
+# Environment Variables
+python-dotenv>=1.0.0
